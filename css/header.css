@@ -1,0 +1,31 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    
+    background: white;
+    
+}
+.logo {
+    width: 120px;
+    padding: 25px;
+}
+.nav{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 30px;
+  
+}
+.nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: black;
+}
+.nav li:last-child a {
+      background-color: rgb(18, 124, 216);
+      padding: 10px 15px;
+      color: white;
+      border-radius: 7px;
+}

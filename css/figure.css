@@ -1,0 +1,16 @@
+.first-figure  h3{
+    text-align: center;
+    padding: 6px;
+}
+.Rectangle-figure {
+    display: inline-flex;
+    justify-content: space-between;
+    width: 120px;
+    gap: 3px;
+    padding: 12px;
+    height: 80px;
+    padding-left: 30px;
+}
+
+
+

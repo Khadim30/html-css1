@@ -1,0 +1,39 @@
+.form-formulaires {
+    display: flex;
+    gap: 2px;
+    padding: 30px 60px;
+    background-color:  rgba(226, 228, 228, 0.368);
+}
+.image-formulaire {
+   width: 198px;
+   padding-top: 34px;
+}
+.formulaire {
+   padding: 1px;
+   border-radius: 2px;
+  
+}
+.form-formulaires .formulaire {
+    display: inline-block;
+    justify-content: space-between;
+    padding: 16px 7px; 
+    color: #000;
+}
+.formulaire , input {
+    padding-right: 50px;
+    padding-left: 55px;
+    border: 1px;
+    color: rgba(176, 163, 163, 0.748);
+}
+.form-checkbox {
+    display: block;
+    justify-content: space-between;
+}
+.form-box {
+   padding-bottom: 10px;
+
+}
+
+
+
+

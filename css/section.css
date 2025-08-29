@@ -1,0 +1,38 @@
+.section {
+    padding: 5px;
+    background-color: rgba(226, 228, 228, 0.368);
+  
+}
+.section h5{
+    color: rgb(4, 4, 98);
+}
+.section-title {
+    text-align: center;
+    font-size: 25px;
+}
+.section-white a{
+    text-decoration: none;
+  
+}
+.section-white div{
+   padding-left: 10px;
+   display: inline-block;
+   gap: 100px;
+   color: rgba(27, 71, 160, 0.881);
+   padding: 30px;
+   margin: 10px;
+   width: 110px;
+   text-align: center;
+   padding: 20px 50px;
+}
+ .section-navig{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 32px;
+    text-align: center;
+}
+.navig a {
+   text-decoration: none;
+}
+

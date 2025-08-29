@@ -1,0 +1,39 @@
+.jumbotron {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+   
+}
+.jumbotron-left, .jumbotron-right {
+    width: 50%; 
+    display: inline-block;
+}
+.jumbotron-left h1{
+    font-size: 45px;
+    font-weight: 900;
+    padding: 3px;
+
+}
+.jumbotron-right img{
+    width: 400px;
+    padding-right: 100%;
+    padding-left: 190px;
+}
+.jumbotron-left ul {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+    padding-left: 0;
+}
+.jumbotron-links li a {
+    text-decoration: none;
+    display: inline-block;
+    color: rgb(63, 181, 142);
+}
+.jumbotron-links li:first-child a{
+    background-color: rgb(218, 248, 233);
+    padding: 10px 14px;
+    border-radius: 5px;
+}
